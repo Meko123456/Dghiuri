@@ -51,7 +51,7 @@ holds up. Dghiuri is that proof.
 
 ## Architecture
 
-Single-module Compose app on the shared toolchain (Gradle 9.9 / AGP 9.5 / Compose BOM 2026.11):
+Single-module Compose app on the shared toolchain (Gradle 9.9 / AGP 9.5 / Compose BOM 2026.12):
 
 ```
 data/     Room: Entry(epochDay PK, markdown, mood, updatedAt) + DAO + repository
